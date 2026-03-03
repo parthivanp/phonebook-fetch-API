@@ -1,0 +1,254 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+header {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.search-section {
+  padding: 25px;
+  background: #f8f9fa;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+#searchInput {
+  flex: 1;
+  padding: 12px 20px;
+  border: 2px solid #e9ecef;
+  border-radius: 25px;
+  font-size: 16px;
+  min-width: 250px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #4facfe;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #3d94e6;
+  transform: translateY(-2px);
+}
+
+/* View All Button Specific Styling */
+.view-all-btn {
+  background: #17a2b8;
+  padding: 12px 20px;
+  font-size: 15px;
+}
+
+.view-all-btn:hover {
+  background: #138496;
+}
+
+.form-section {
+  padding: 30px;
+  background: white;
+}
+
+#formTitle {
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 1.8em;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #555;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"] {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4facfe;
+  box-shadow: 0 0 0 3px rgba(79, 172, 254, 0.1);
+}
+
+#submitBtn {
+  background: #28a745;
+  padding: 15px 40px;
+  font-size: 18px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+#cancelBtn {
+  background: #dc3545;
+  margin-left: 10px;
+  width: auto;
+}
+
+.contacts-section {
+  padding: 30px;
+  background: white;
+}
+
+.contacts-section h2 {
+  margin-bottom: 25px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contacts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.contact-card {
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 25px;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-color: #4facfe;
+}
+
+.contact-name {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.contact-phone {
+  font-size: 1.1em;
+  color: #4facfe;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.contact-email {
+  color: #666;
+  font-size: 0.95em;
+  margin-bottom: 15px;
+}
+
+.contact-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn {
+  background: #ffc107;
+  color: #333;
+  padding: 8px 15px;
+  font-size: 14px;
+}
+
+.delete-btn {
+  background: #dc3545;
+  padding: 8px 15px;
+  font-size: 14px;
+}
+
+.no-contacts {
+  text-align: center;
+  color: #666;
+  font-size: 1.2em;
+  padding: 50px;
+  background: #f8f9fa;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.message {
+  padding: 15px 30px;
+  margin: 20px 30px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+  display: none;
+}
+
+.message.success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.message.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+@media (max-width: 768px) {
+  .search-section {
+    flex-direction: column;
+  }
+
+  #searchInput {
+    min-width: auto;
+  }
+
+  .contacts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .view-all-btn {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
